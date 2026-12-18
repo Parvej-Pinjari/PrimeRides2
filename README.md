@@ -438,7 +438,7 @@ These ensure transparency, fairness, and user trust.
 
 **Parvej Pinjari**
 📧 Email: **[parvejpinjari007@gmail.com](mailto:parvejpinjari007@gmail.com)**
-💻 GitHub: [https://github.com/Parvej-Developers](https://github.com/Parvej-Developers)
+💻 GitHub: [https://github.com/Parvej-Pinjari/](https://github.com/Parvej-Developers)
 
 ---
 
