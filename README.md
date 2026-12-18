@@ -4,10 +4,10 @@
 <img src="SNAPSHOTS/home.png" width="90%">
 
 ## 🛠 Admin Dashboard
-<img src="SNAPSHOTS/Admin.png" width="90%">
+<img src="SNAPSHOTS/admin.png" width="90%">
 
 ## 👤 User Panel
-<img src="SNAPSHOTS/User.png" width="90%">
+<img src="SNAPSHOTS/user.png" width="90%">
 
 ## 🚖 Driver Panel
 <img src="SNAPSHOTS/Driver.png" width="90%">
